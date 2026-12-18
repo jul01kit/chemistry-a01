@@ -1,0 +1,16 @@
+topic,temperature,validity,uniqueness,formula_disagreement,completeness,attempts,total_candidates,valid_candidates,json_errors
+penicillins,0.0,33.33,10.0,100.0,100.0,6,30,10,0
+penicillins,0.2,96.67,55.17,100.0,100.0,6,30,29,0
+penicillins,0.5,70.0,95.24,100.0,100.0,6,30,21,0
+penicillins,0.7,70.0,85.71,100.0,100.0,6,30,21,0
+penicillins,0.9,36.67,100.0,100.0,100.0,7,30,11,0
+spices,0.0,100.0,30.0,100.0,100.0,6,30,30,0
+spices,0.2,96.67,41.38,96.55,100.0,7,30,29,0
+spices,0.5,80.0,91.67,87.5,100.0,6,30,24,0
+spices,0.7,86.67,92.31,76.92,100.0,6,30,26,0
+spices,0.9,86.67,96.15,73.08,100.0,6,30,26,0
+foaming_agents,0.0,100.0,30.0,73.33,100.0,12,30,30,0
+foaming_agents,0.2,86.67,65.38,88.46,100.0,27,30,26,0
+foaming_agents,0.5,93.33,75.0,82.14,100.0,12,30,28,0
+foaming_agents,0.7,86.67,76.92,80.77,100.0,16,30,26,0
+foaming_agents,0.9,83.33,80.0,88.0,100.0,6,30,25,0

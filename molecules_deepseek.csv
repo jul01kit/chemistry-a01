@@ -1,0 +1,451 @@
+name,smiles,formula,rdkit_formula,formula_match,topic,temperature,complete
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.0,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.0,True
+Amoxicillin,CC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccc(N)c(O)c1,C16H19N3O5S,C17H21N3O5S,False,penicillins,0.0,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.0,True
+Methicillin,COc1cccc(OC)c1CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C17H20N2O6S,C18H22N2O6S,False,penicillins,0.0,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.0,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.0,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.0,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.0,True
+Methicillin,COc1cc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c(OC)c(OC)c1OC,C17H20N2O6S,C19H24N2O8S,False,penicillins,0.0,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.0,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.0,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.0,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.0,True
+Cloxacillin,CC(=O)Nc1c(Cl)cccc1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H18ClN3O5S,C17H18ClN3O5S,False,penicillins,0.0,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.0,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.0,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.0,True
+Methicillin,COc1ccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c(OC)c1OC,C17H20N2O6S,C18H22N2O7S,False,penicillins,0.0,True
+Cloxacillin,CC1(C)SC2C(NC(=O)c3c(Cl)cccc3C(N)=O)C(=O)N2C1C(=O)O,C19H18ClN3O5S,C16H16ClN3O5S,False,penicillins,0.0,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.0,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.0,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.0,True
+Methicillin,COc1cccc(OC)c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.0,True
+Cloxacillin,CC(=O)Nc1cccc(Cl)c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H18ClN3O5S,C17H18ClN3O5S,False,penicillins,0.0,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.0,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.0,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.0,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.0,True
+Cloxacillin,CC(=O)Nc1c(Cl)cccc1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H18ClN3O5S,C17H18ClN3O5S,False,penicillins,0.0,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.2,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.2,True
+Amoxicillin,CC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccc(N)c(O)c1,C16H19N3O5S,C17H21N3O5S,False,penicillins,0.2,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.2,True
+Methicillin,COc1cccc(OC)c1CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C17H20N2O6S,C18H22N2O6S,False,penicillins,0.2,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.2,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.2,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.2,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.2,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.2,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.2,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.2,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.2,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.2,True
+Cloxacillin,CC1N2C(=O)C(NC(=O)c3c(Cl)cccc3C(=O)O)C2SC1(C)C(=O)O,C19H18ClN3O5S,C16H15ClN2O6S,False,penicillins,0.2,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.2,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.2,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.2,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.2,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.2,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.2,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.2,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.2,True
+Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.2,True
+Methicillin,COc1cccc(OC)c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.2,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.2,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.2,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.2,True
+Methicillin,COc1cc(CC(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c(OC)c(OC)c1OC,C17H20N2O6S,C20H26N2O8S,False,penicillins,0.2,True
+Cloxacillin,CC1(C)SC2C(NC(=O)C3=C(c4ccccc4Cl)C(=O)N3)C(=O)N2C1C(=O)O,C19H18ClN3O5S,C18H16ClN3O5S,False,penicillins,0.2,True
+Penicillin G,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.5,True
+Penicillin V,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.5,True
+Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.5,True
+Ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.5,True
+Methicillin,COc1cccc(OC)c1C(=O)N[C@@H]1C(=O)N2[C@@H](C(=O)O)C(C)(C)S[C@@H]12,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.5,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.5,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.5,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.5,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.5,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.5,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.5,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.5,True
+Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.5,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.5,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.5,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.5,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.5,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.5,True
+Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.5,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.5,True
+Penicillin G,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.5,True
+Penicillin V,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.5,True
+Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.5,True
+Ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.5,True
+Cloxacillin,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@H]1SC(C)(C)[C@H]2C(=O)O,C19H18ClN3O5S,C19H18ClN3O5S,True,penicillins,0.5,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.5,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.5,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.5,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.5,True
+Cloxacillin,CC1(C)SC2C(NC(=O)c3c(Cl)cccc3C(N)=O)C(=O)N2C1C(=O)O,C19H18ClN3O5S,C16H16ClN3O5S,False,penicillins,0.5,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.7,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.7,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.7,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.7,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.7,True
+Penicillin G,CC1(C)S[C@@H]2[C@@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.7,True
+Penicillin V,CC1(C)S[C@@H]2[C@@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.7,True
+Amoxicillin,CC1(C)S[C@@H]2[C@@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.7,True
+Ampicillin,CC1(C)S[C@@H]2[C@@H](NC(=O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.7,True
+Methicillin,COc1cccc(OC)c1C(=O)N[C@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.7,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.7,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.7,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.7,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.7,True
+Methicillin,COc1cccc(OC)c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.7,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.7,True
+Amoxicillin,CC1(C)SC2C(NC(=O)C(O)c3ccc(N)c(O)c3)C(=O)N2C1C(=O)O,C16H19N3O5S,C16H19N3O6S,False,penicillins,0.7,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.7,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.7,True
+Cloxacillin,CC1(C)SC2C(NC(=O)c3cccc(Cl)c3O)C(=O)N2C1C(=O)O,C19H18ClN3O5S,C15H15ClN2O5S,False,penicillins,0.7,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.7,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.7,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.7,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.7,True
+Cloxacillin,CC1N2C(=O)C(NC(=O)c3c(Cl)cccc3C(=O)O)C2SC1(C)C,C19H18ClN3O5S,C16H17ClN2O4S,False,penicillins,0.7,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.7,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.7,True
+Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.7,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.7,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1OC,C17H20N2O6S,C17H20N2O6S,True,penicillins,0.7,True
+Penicillin G (Benzylpenicillin),CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.9,True
+Penicillin V (Phenoxymethylpenicillin),CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.9,True
+Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.9,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.9,True
+Cloxacillin,Cc1noc(-c2ccccc2Cl)c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H18ClN3O5S,C19H18ClN3O5S,True,penicillins,0.9,True
+Penicillin G,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.9,True
+Penicillin V,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.9,True
+Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,C16H19N3O5S,True,penicillins,0.9,True
+Ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.9,True
+Cloxacillin,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H18ClN3O5S,C19H18ClN3O5S,True,penicillins,0.9,True
+Penicillin G (Benzylpenicillin),CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.9,True
+Penicillin V (Phenoxymethylpenicillin),CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.9,True
+Amoxicillin,CC1N2C(=O)C(NC(=O)C(C(=O)O)c3ccc(N)c(O)c3)C2SC1(C)C,C16H19N3O5S,C17H21N3O5S,False,penicillins,0.9,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.9,True
+Methicillin,COc1cc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c(C)c(C)c1OC,C17H20N2O6S,C19H24N2O6S,False,penicillins,0.9,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.9,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.9,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.9,True
+Cloxacillin,CC(=O)Nc1c(Cl)cccc1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H18ClN3O5S,C17H18ClN3O5S,False,penicillins,0.9,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.9,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.9,True
+Penicillin V,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O5S,C16H18N2O5S,True,penicillins,0.9,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.9,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.9,True
+Methicillin,COc1cc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c(OC)c(OC)c1OC,C17H20N2O6S,C19H24N2O8S,False,penicillins,0.9,True
+Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,C16H18N2O4S,True,penicillins,0.9,True
+Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,C16H19N3O4S,True,penicillins,0.9,True
+Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(c3ccc(c(c3)O)N)C(=O)O)C,C16H19N3O5S,,,penicillins,0.9,True
+Methicillin,COc1cccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)c1,C17H20N2O6S,C16H18N2O5S,False,penicillins,0.9,True
+Cloxacillin,COc1c(Cl)cccc1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H18ClN3O5S,C16H17ClN2O5S,False,penicillins,0.9,True
+Capsaicin,COC(=O)C=CCCCCCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C21H31NO3,False,spices,0.0,True
+Curcumin,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.0,True
+Piperine,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.0,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.0,True
+Cinnamaldehyde,C=CC(=O)c1ccccc1,C9H8O,C9H8O,True,spices,0.0,True
+Capsaicin,CC(=O)CNC=Cc1cc(CCCC=C(C)C)ccc1O,C18H27NO3,C18H25NO2,False,spices,0.0,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.0,True
+Piperine,O=C(\C=C\c1ccccc1OCO2)N3CCCCC3,C17H19NO3,,,spices,0.0,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.0,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.0,True
+Capsaicin,COC(=O)C=CCCCCCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C21H31NO3,False,spices,0.0,True
+Curcumin,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.0,True
+Piperine,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.0,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.0,True
+Cinnamaldehyde,C=CC(=O)c1ccccc1,C9H8O,C9H8O,True,spices,0.0,True
+Capsaicin,COc1cc(CNC(=O)CCC=C(C)C)ccc1O,C18H27NO3,C15H21NO3,False,spices,0.0,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.0,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.0,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.0,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.0,True
+Capsaicin,COc1cc(CNC(=O)C/C=C/C(C)C)ccc1O,C18H27NO3,C15H21NO3,False,spices,0.0,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.0,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.0,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.0,True
+Cinnamaldehyde,C=CC(=O)c1ccccc1,C9H8O,C9H8O,True,spices,0.0,True
+Capsaicin,COc1cc(CNC(=O)CCCCCC/C=C/C(C)C)ccc1O,C18H27NO3,C20H31NO3,False,spices,0.0,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.0,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)cc2OC)ccc1O,C21H20O6,C21H20O6,True,spices,0.0,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.0,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.0,True
+Capsaicin,COC(=O)C=CCCCCCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C21H31NO3,False,spices,0.2,True
+Curcumin,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.2,True
+Piperine,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.2,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.2,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.2,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.2,True
+Capsaicin,COc1ccc(CCNC(=O)CCCCC/C=C/C(C)C)cc1O,C18H27NO3,C20H31NO3,False,spices,0.2,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.2,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.2,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.2,True
+Capsaicin,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,C18H27NO3,C18H27NO3,True,spices,0.2,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.2,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.2,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.2,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.2,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.2,True
+Capsaicin,COc1ccc(CCNC(=O)CCCCC/C=C/C(C)C)cc1O,C18H27NO3,C20H31NO3,False,spices,0.2,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.2,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.2,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.2,True
+Piperine,O=C(/C=C/c1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C14H15NO3,False,spices,0.2,True
+Curcumin,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.2,True
+Capsaicin,COc1cc(CNC(=O)CCCCC=CC(C)C)ccc1O,C18H27NO3,C18H27NO3,True,spices,0.2,True
+Cinnamaldehyde,O=CC=Cc1ccccc1,C9H8O,C9H8O,True,spices,0.2,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.2,True
+Piperine,O=C(/C=C/CN1CCCCC1)/C=C/c1ccc2c(c1)OCO2,C17H19NO3,C18H21NO3,False,spices,0.2,True
+Capsaicin,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,C18H27NO3,C18H27NO3,True,spices,0.2,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.2,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.2,True
+Gingerol,CCCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C17H26O4,C18H28O4,False,spices,0.2,True
+Capsaicin,COC(=O)CCC=CCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C19H27NO3,False,spices,0.5,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.5,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.5,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.5,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.5,True
+Capsaicin,COC(=O)C=CCCC=CCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C21H29NO3,False,spices,0.5,True
+Curcumin,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.5,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.5,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.5,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.5,True
+Capsaicin,COc1cc(CNC(=O)CCC/C=C/C(C)C)ccc1O,C18H27NO3,C17H25NO3,False,spices,0.5,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.5,True
+Piperine,O=C(/C=C/c1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C14H15NO3,False,spices,0.5,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.5,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.5,True
+Curcumin,COc1ccc(/C=C/C(=O)CC(=O)/C=C/c2ccc(OC)c(O)c2)cc1O,C21H20O6,C21H20O6,True,spices,0.5,True
+Capsaicin,COc1ccc(CCNC(=O)CCCCC=CC(C)C)cc1O,C18H27NO3,C19H29NO3,False,spices,0.5,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.5,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.5,True
+Eugenol,C=CCc1ccc(OC)c(O)c1,C10H12O2,C10H12O2,True,spices,0.5,True
+Capsaicin,C=CCCCCCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C19H29NO,False,spices,0.5,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.5,True
+Piperine,O=C(\C=C\c1ccccc1OCO2)N3CCCCC3,C17H19NO3,,,spices,0.5,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.5,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.5,True
+curcumin,COc1ccc(/C=C/C(=O)CC(=O)/C=C/c2ccc(OC)c(O)c2)cc1O,C21H20O6,C21H20O6,True,spices,0.5,True
+piperine,COc1cc2c(cc1OC)OCO2/C=C/C(=O)N3CCCC3,C17H19NO3,,,spices,0.5,True
+capsaicin,COc1ccc(CCNC(=O)CCCCC/C=C/C(C)C)cc1O,C18H27NO3,C20H31NO3,False,spices,0.5,True
+cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.5,True
+eugenol,C=CCc1ccc(OC)c(O)c1,C10H12O2,C10H12O2,True,spices,0.5,True
+Curcumin,COc1ccc(/C=C/C(=O)CC(=O)/C=C/c2ccc(OC)c(O)c2)cc1O,C21H20O6,C21H20O6,True,spices,0.7,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.7,True
+Capsaicin,COc1cc(CNC(=O)CCC/C=C/C(C)C)ccc1O,C18H27NO3,C17H25NO3,False,spices,0.7,True
+Eugenol,C=CCc1ccc(OC)c(O)c1,C10H12O2,C10H12O2,True,spices,0.7,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.7,True
+Capsaicin,COc1cc(CNC(=O)CCCCC/C=C/C(C)C)ccc1O,C18H27NO3,C19H29NO3,False,spices,0.7,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.7,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.7,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.7,True
+Gingerol,CCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C17H26O4,C17H26O4,True,spices,0.7,True
+curcumin,COc1ccc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)cc1O,C21H20O6,C21H20O6,True,spices,0.7,True
+capsaicin,COc1cc(CNC(=O)CCC=CC(C)C)ccc1O,C18H27NO3,C16H23NO3,False,spices,0.7,True
+piperine,C1=CC2=C(C=C1)OCO2/C=C/C=C/C(=O)N3CCCCC3,C17H19NO3,,,spices,0.7,True
+eugenol,C=Cc1ccc(O)c(OC)c1,C10H12O2,C9H10O2,False,spices,0.7,True
+cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.7,True
+Capsaicin,COC(=O)C=CCCCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C19H27NO3,False,spices,0.7,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.7,True
+Piperine,O=C(/C=C/C=C/c1ccccc1)N1CCCCC1,C17H19NO3,C16H19NO,False,spices,0.7,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.7,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.7,True
+curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.7,True
+piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.7,True
+capsaicin,COc1cc(CNC(=O)CCC/C=C/C(C)C)ccc1O,C18H27NO3,C17H25NO3,False,spices,0.7,True
+eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.7,True
+cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.7,True
+Capsaicin,COC(=O)C=CCCCCCNC(=O)c1ccc(C(C)(C)C)cc1,C18H27NO3,C20H29NO3,False,spices,0.7,True
+Curcumin,COc1ccc(O)c(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)c1,C21H20O6,C21H20O6,True,spices,0.7,True
+Piperine,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.7,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.7,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.7,True
+Piperine,Cc1cc2ccc1OCOCN1CCCC(=CC=CC=C2)C1=O,C17H19NO3,C19H21NO3,False,spices,0.9,True
+Capsaicin,COc1ccc(CNC(=O)CCCCC=C(C)C)cc1O,C18H27NO3,C17H25NO3,False,spices,0.9,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.9,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.9,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.9,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.9,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C17H19NO3,True,spices,0.9,True
+Capsaicin,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,C18H27NO3,C18H27NO3,True,spices,0.9,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.9,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.9,True
+Capsaicin,CC(C)/C=C\CCCCC(=O)NCCc1ccc(CC(C)C)cc1O,C18H27NO3,C22H35NO2,False,spices,0.9,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.9,True
+Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCC1,C17H19NO3,C16H17NO3,False,spices,0.9,True
+Allicin,C=CCSS(=O)CC=C,C6H10OS2,C6H10OS2,True,spices,0.9,True
+Eugenol,C=CCc1ccc(OC)c(O)c1,C10H12O2,C10H12O2,True,spices,0.9,True
+Capsaicin,CCCCCC/C=C/CC(=O)NCCc1ccc(O)c(OC)c1,C18H27NO3,C19H29NO3,False,spices,0.9,True
+Piperine,O=C(/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,C15H17NO3,False,spices,0.9,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.9,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.9,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.9,True
+Capsaicin,COC(=O)C=CCCCCCNC(=O)Cc1ccc(CC(C)C)cc1,C18H27NO3,C21H31NO3,False,spices,0.9,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.9,True
+Piperine,C=CC(=O)N1CCc2cc3c(cc2C1)OCO3,C17H19NO3,C13H13NO3,False,spices,0.9,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.9,True
+Eugenol,C=CCc1ccc(OC)c(O)c1,C10H12O2,C10H12O2,True,spices,0.9,True
+Capsaicin,CC(C)=CCCCc1ccc(NC(=O)CO)cc1,C18H27NO3,C15H21NO2,False,spices,0.9,True
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,C21H20O6,True,spices,0.9,True
+Piperine,O=C(/C=C/C=C/c1ccccc1)N1CCCC1,C17H19NO3,C15H17NO,False,spices,0.9,True
+Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,C10H12O2,True,spices,0.9,True
+Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,C9H8O,True,spices,0.9,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.0,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.0,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.0,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.0,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.0,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.0,True
+Cetyltrimethylammonium bromide,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C19H42BrN,C19H42BrN,True,foaming_agents,0.0,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.0,True
+Lauramide DEA,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,C16H33NO3,True,foaming_agents,0.0,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.0,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.0,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.0,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.0,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.0,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,(C2H6OSi)n,C8H24O2Si3,False,foaming_agents,0.0,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO3S,False,foaming_agents,0.0,True
+Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C14H29NaO5S,True,foaming_agents,0.0,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.0,True
+Sodium bicarbonate,O=C([O-])O.[Na+],CHNaO3,CHNaO3,True,foaming_agents,0.0,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCCN(C)(C)CC(=O)[O-],C19H38N2O3,,,foaming_agents,0.0,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.0,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.0,True
+Azodicarbonamide,NC(=O)/N=N/C(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.0,True
+Lauramide DEA,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,C16H33NO3,True,foaming_agents,0.0,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.0,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.0,True
+Cocoamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.0,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.0,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.0,True
+Sodium dodecylbenzene sulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.0,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.2,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.2,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.2,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.2,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,(C2H6OSi)n,C8H24O2Si3,False,foaming_agents,0.2,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.2,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.2,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.2,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C6H18OSi2,C8H24O2Si3,False,foaming_agents,0.2,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.2,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.2,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.2,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.2,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.2,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C6H18OSi3,C8H24O2Si3,False,foaming_agents,0.2,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.2,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.2,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.2,True
+Lauramide DEA,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,C16H33NO3,True,foaming_agents,0.2,True
+Ammonium lauryl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+],C12H29NO4S,C12H29NO4S,True,foaming_agents,0.2,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.2,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.2,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.2,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.2,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,(C2H6OSi)n,C8H24O2Si3,False,foaming_agents,0.2,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.2,True
+Dodecyl dimethyl betaine,CCCCCCCCCCCC[N+](C)(C)CC(=O)[O-],C16H33NO2,C16H33NO2,True,foaming_agents,0.2,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.2,True
+Lauramide DEA,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,C16H33NO3,True,foaming_agents,0.2,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.2,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.5,True
+Sodium laureth-2 sulfate,CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],C16H33NaO7S,C16H33NaO6S,False,foaming_agents,0.5,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.5,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.5,True
+Lauramidopropyl betaine,CCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C17H34N2O3,False,foaming_agents,0.5,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.5,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.5,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.5,True
+Sodium bicarbonate,O=C([O-])O.[Na+],CHNaO3,CHNaO3,True,foaming_agents,0.5,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C8H24O2Si3,C8H24O2Si3,True,foaming_agents,0.5,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.5,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.5,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.5,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.5,True
+Sodium laureth sulfate (2 EO),CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],C16H33NaO6S,C16H33NaO6S,True,foaming_agents,0.5,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.5,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.5,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.5,True
+Sodium bicarbonate,O=C([O-])O.[Na+],CHNaO3,CHNaO3,True,foaming_agents,0.5,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C6H18OSi3,C8H24O2Si3,False,foaming_agents,0.5,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.5,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.5,True
+Cocoamidopropyl betaine,CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C18H36N2O3,False,foaming_agents,0.5,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.5,True
+Cetyl alcohol,CCCCCCCCCCCCCCCCO,C16H34O,C16H34O,True,foaming_agents,0.5,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.5,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.5,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.5,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.5,True
+Pentane,CCCCC,C5H12,C5H12,True,foaming_agents,0.5,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.7,True
+Sodium dodecylbenzene sulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.7,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.7,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.7,True
+Lauramidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C20H40N2O3,C19H38N2O3,False,foaming_agents,0.7,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO3S,False,foaming_agents,0.7,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.7,True
+Lauramidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.7,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.7,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.7,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.7,True
+Azodicarbonamide,O=C(NN=C(N)=O)N=C=O,C2H4N4O2,,,foaming_agents,0.7,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.7,True
+Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOS(=O)(=O)[O-].[Na+],C12H25NaO5S,C34H69NaO15S,False,foaming_agents,0.7,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C6H18OSi3,C8H24O2Si3,False,foaming_agents,0.7,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.7,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.7,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.7,True
+Lauramide DEA,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,C16H33NO3,True,foaming_agents,0.7,True
+Sodium stearate,CCCCCCCCCCCCCCCCCC(=O)[O-].[Na+],C18H35NaO2,C18H35NaO2,True,foaming_agents,0.7,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.7,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.7,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.7,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO6S,C16H33NaO6S,False,foaming_agents,0.7,True
+Cetyl alcohol,CCCCCCCCCCCCCCCCO,C16H34O,C16H34O,True,foaming_agents,0.7,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.7,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.7,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C18H36N2O3,False,foaming_agents,0.7,True
+Sodium lauryl ether sulfate,CCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,C16H33NaO6S,False,foaming_agents,0.7,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C6H18OSi2,C8H24O2Si3,False,foaming_agents,0.7,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.9,True
+Azodicarbonamide,O=C(NN=C(N)=O)N=C=O,C2H4N4O2,,,foaming_agents,0.9,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.9,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.9,True
+Polydimethylsiloxane (trimethylsiloxy terminated),C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C7H22O2Si3,C8H24O2Si3,False,foaming_agents,0.9,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.9,True
+Azodicarbonamide,O=C(NN=C(=O)N)N,C2H4N4O2,,,foaming_agents,0.9,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.9,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,(C2H6OSi)n,C8H24O2Si3,False,foaming_agents,0.9,True
+Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOCCOCCOS(=O)(=O)[O-].[Na+],C16H33NaO6S,C18H37NaO7S,False,foaming_agents,0.9,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.9,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.9,True
+Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.9,True
+Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOCCOCCOCCOCCOS(=O)(=O)[O-].[Na+],C18H37NaO8S,C22H45NaO9S,False,foaming_agents,0.9,True
+Sodium bicarbonate,O=C([O-])O.[Na+],CHNaO3,CHNaO3,True,foaming_agents,0.9,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.9,True
+Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,C18H29NaO3S,True,foaming_agents,0.9,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.9,True
+Sodium bicarbonate,O=C([O-])O.[Na+],CHNaO3,CHNaO3,True,foaming_agents,0.9,True
+Perfluorooctanoic acid,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,C8HF15O2,C8HF15O2,True,foaming_agents,0.9,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.9,True
+Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,C2H4N4O2,True,foaming_agents,0.9,True
+Cocoamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C19H38N2O3,True,foaming_agents,0.9,True
+Sodium lauryl ether sulfate,CCOCCOCCOCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO7S,C18H37NaO7S,False,foaming_agents,0.9,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,C6H18OSi2,C8H24O2Si3,False,foaming_agents,0.9,True
+Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,C12H25NaO4S,True,foaming_agents,0.9,True
+Azodicarbonamide,O=C(NN=C(N)=O)N=C=O,C2H4N4O2,,,foaming_agents,0.9,True
+Cocoamidopropyl betaine,CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,C18H36N2O3,False,foaming_agents,0.9,True
+Polydimethylsiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,(C2H6OSi)n,C8H24O2Si3,False,foaming_agents,0.9,True
+Sodium bicarbonate,O=C([O-])O.[Na+],NaHCO3,CHNaO3,False,foaming_agents,0.9,True
